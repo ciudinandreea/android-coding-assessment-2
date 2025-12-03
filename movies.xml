@@ -1,0 +1,33 @@
+<movies>
+    <movie>
+        <title>The Matrix</title>
+        <profit>465.7</profit>
+        <genre>Sci-Fi</genre>
+        <releaseDate>1999-03-31</releaseDate>
+        <platform>Hulu</platform>
+    </movie>
+
+    <movie>
+        <title>Eternal Sunshine of the Spotless Mind</title>
+        <profit>74.0</profit>
+        <genre>Romance/Sci-Fi</genre>
+        <releaseDate>2004-03-19</releaseDate>
+        <platform>Prime Video</platform>
+    </movie>
+
+    <movie>
+        <title>Spirited Away</title>
+        <profit>395.8</profit>
+        <genre>Animation</genre>
+        <releaseDate>2001-07-20</releaseDate>
+        <platform>Netflix</platform>
+    </movie>
+
+    <movie>
+        <title>The Departed</title>
+        <profit>289.8</profit>
+        <genre>Crime/Thriller</genre>
+        <releaseDate>2006-10-06</releaseDate>
+        <platform>HBO Max</platform>
+    </movie>
+</movies>
